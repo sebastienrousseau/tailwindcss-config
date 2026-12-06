@@ -1,6 +1,6 @@
 # Maintainer: Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>
 pkgname=nodejs-sebastienrousseau-tailwindcss-config
-pkgver=0.0.9
+pkgver=0.0.10
 pkgrel=1
 pkgdesc="Shareable Tailwind CSS configuration providing standardized theme design tokens, color palettes, and typography"
 arch=('any')
